@@ -1,11 +1,15 @@
 ---
-title: "nicolemannix.github.io"
+title: "Nicole Mannix"
+image: beach.jpeg
+about: 
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/nicole-mannix-denverco/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BQZGTMR%2BvRueRn16G5GKuxw%3D%3D
+    - text: GitHub
+      href: https://github.com/nicolemannix
+    - text: Email
+      href: mailto:nmannix07@gmail.com
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
