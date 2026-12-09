@@ -17,11 +17,10 @@ about:
       href: mailto:nmannix07@gmail.com
 ---
 
- #notes: need to make the entire home page fit the wide screen better, fix the dimensions of the school logos at the bottom and consistent spacing of the paragraphs and photos throughout. 
- 
 Hello, and welcome to my website! I am a graduate student at Colorado State University working on my Professional Science Master’s degree in Ecosystem Science and Sustainability with a focus in water resources. I am completing coursework in data science, GIS, and Colorado water policy.
 
 I grew up in Alaska, where I developed a great love of the outdoors. Through my primary education and numerous activities, I also began to appreciate natural science, and this led me to my undergraduate university and choice of major. I studied Biology and Environmental Policy and Decision-Making at the University of Puget Sound (UPS). During this time, I completed two major projects which you can see in detail on the Projects page.
+
 
 ::: {layout-ncol="2"}
 ![Eagle Beach](eagle_beach.jpeg){width="100%"}
@@ -31,6 +30,7 @@ I grew up in Alaska, where I developed a great love of the outdoors. Through my 
 
 After graduating, I worked in a seasonal position at the water quality laboratory Admiralty Environmental in my hometown, Juneau Alaska. I then spent three months living in Montauban, Occitanie France for the TAPIF program; I minored in French at UPS and was looking for something comparable to a post-grad study abroad program. Finally, I settled back down in Issaquah, Washington (just east of Seattle) and worked for 1 year at the consulting firm WSP as an Environmental Scientist.
 
+
 ::: {layout-ncol="2"}
 ![Admiralty Environmental](admiralty.png){width="100%"}
 
@@ -38,6 +38,7 @@ After graduating, I worked in a seasonal position at the water quality laborator
 :::
 
 During this time, I was supposed to be nearly full time as a fieldwork team member on a massive federal groundwater monitoring project. Unfortunately, due to a change in administration, this project was indefinitely put on hold so I assisted other projects wherever I could—it became an opportunity to learn about water management and the directions I could choose to go in a water-centered career. Ultimately this led me to the Professional Science Master’s degree. I have been moving diagonally southeast across the country so far (Alaska, Washington, Colorado) but plan to stick around the Front Range, and I have been having a blast exploring this beautiful state!
+
 
 ::: {layout-ncol="2"}
 ![](ups.png){width="100%"}
