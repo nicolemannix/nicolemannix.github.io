@@ -9,7 +9,9 @@ website:
       - href: index.qmd
         text: Home
       - projects.qmd
-      - resume.qmd
+      - href: Resume.pdf
+        text: Resume
+        target: _blank
 
 format:
   html:
