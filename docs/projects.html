@@ -50,6 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/bootstrap/bootstrap-41c0af10908d7b098ac936763e582917.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/bootstrap/bootstrap-dark-df07115ad9f15e2ef3479c789e6873c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="site_libs/bootstrap/bootstrap-41c0af10908d7b098ac936763e582917.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -285,8 +288,15 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#undergraduate-projects" id="toc-undergraduate-projects" class="nav-link active" data-scroll-target="#undergraduate-projects">Undergraduate Projects</a></li>
+  <li><a href="#certifications" id="toc-certifications" class="nav-link" data-scroll-target="#certifications">Certifications</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -311,16 +321,44 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Over the summer in 2022 going into my fourth year at UPS I had the privilege to do undergraduate research for 10 weeks in Professor Joel Elliott’s laboratory, studying a parasite infecting eel grass in the Puget Sound. I continued studying eel grass into the fall, producing a research paper about interactions between filter feeders and the parasite.</p>
+<section id="undergraduate-projects" class="level2">
+<h2 class="anchored" data-anchor-id="undergraduate-projects">Undergraduate Projects</h2>
+<div style="border-left: 4px solid #52796f; background-color: rgba(82, 115, 117, 0.10); padding: 20px; margin: 20px 0; border-radius: 4px;">
+<p>Over the summer in 2022 going into my fourth year at UPS, I had the privilege to do undergraduate research for 10 weeks in Professor Joel Elliott’s laboratory, studying a parasite infecting eel grass in the Puget Sound. I continued studying eel grass into the fall, producing a research paper about interactions between filter feeders and the parasite.</p>
+</div>
 <iframe src="research.pdf" width="120%" height="800px">
 </iframe>
 <iframe src="marine_paper.pdf" width="120%" height="600px">
 </iframe>
+<div style="border-left: 4px solid #52796f; background-color: rgba(82, 115, 117, 0.10); padding: 20px; margin: 20px 0; border-radius: 4px;">
 <p>For my senior thesis in the Environmental Policy and Decision-Making major, my group and I produced a Communications Plan advising the sustainability team on outreach strategies surrounding a large geothermal energy project the university planned to start. We conducted in-depth research into geothermal energy projects on other comparable campuses and compiled the results, along with our own student survey, into a document that can be referenced by the sustainability team in the future.</p>
+</div>
 <iframe src="geothermal.pdf" width="120%" height="600px">
 </iframe>
+</section>
+<section id="certifications" class="level2">
+<h2 class="anchored" data-anchor-id="certifications">Certifications</h2>
+<div class="certifications quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="cpr.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="cpr.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></a></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="hazwoper.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="hazwoper.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></a></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -737,6 +775,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
